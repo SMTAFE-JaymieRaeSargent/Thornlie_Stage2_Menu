@@ -367,6 +367,7 @@ GameObject:
   - component: {fileID: 128426866}
   - component: {fileID: 128426865}
   - component: {fileID: 128426864}
+  - component: {fileID: 128426867}
   m_Layer: 5
   m_Name: Continue Button
   m_TagString: Untagged
@@ -452,14 +453,14 @@ MonoBehaviour:
         m_CallState: 2
       - m_Target: {fileID: 459562633}
         m_TargetAssemblyTypeName: LoadScene, Assembly-CSharp
-        m_MethodName: LoadSceneByIndex
-        m_Mode: 3
+        m_MethodName: LoadSceneByName
+        m_Mode: 5
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
           m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
           m_IntArgument: 1
           m_FloatArgument: 0
-          m_StringArgument: 
+          m_StringArgument: Game
           m_BoolArgument: 0
         m_CallState: 2
 --- !u!114 &128426865
@@ -500,6 +501,20 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 128426862}
   m_CullTransparentMesh: 1
+--- !u!114 &128426867
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 128426862}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 369902560295ab04e9a7d5681f367ca2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CheckContinue
+  toggleButton: {fileID: 128426864}
+  fileName: SelectedSlot
 --- !u!1 &163562925
 GameObject:
   m_ObjectHideFlags: 0
@@ -1412,7 +1427,43 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 466295072}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 1287013415}
+        m_TargetAssemblyTypeName: SelectSaveSlot, Assembly-CSharp
+        m_MethodName: SaveSelectedPath
+        m_Mode: 5
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: Slot3
+          m_BoolArgument: 0
+        m_CallState: 2
+      - m_Target: {fileID: 1975671494}
+        m_TargetAssemblyTypeName: GameSaveAndLoad, Assembly-CSharp
+        m_MethodName: SaveGame
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+      - m_Target: {fileID: 459562633}
+        m_TargetAssemblyTypeName: LoadScene, Assembly-CSharp
+        m_MethodName: LoadSceneByName
+        m_Mode: 5
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: Game
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!114 &466295072
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1765,7 +1816,43 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 509035088}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 1287013415}
+        m_TargetAssemblyTypeName: SelectSaveSlot, Assembly-CSharp
+        m_MethodName: SaveSelectedPath
+        m_Mode: 5
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: Slot1
+          m_BoolArgument: 0
+        m_CallState: 2
+      - m_Target: {fileID: 1975671494}
+        m_TargetAssemblyTypeName: GameSaveAndLoad, Assembly-CSharp
+        m_MethodName: SaveGame
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+      - m_Target: {fileID: 459562633}
+        m_TargetAssemblyTypeName: LoadScene, Assembly-CSharp
+        m_MethodName: LoadSceneByName
+        m_Mode: 5
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: Game
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!114 &509035088
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -3412,6 +3499,7 @@ GameObject:
   - component: {fileID: 829864627}
   - component: {fileID: 829864626}
   - component: {fileID: 829864625}
+  - component: {fileID: 829864628}
   m_Layer: 5
   m_Name: Slot 1 Button
   m_TagString: Untagged
@@ -3482,7 +3570,31 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 829864626}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 1287013415}
+        m_TargetAssemblyTypeName: SelectSaveSlot, Assembly-CSharp
+        m_MethodName: SaveSelectedPath
+        m_Mode: 5
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: Slot1
+          m_BoolArgument: 0
+        m_CallState: 2
+      - m_Target: {fileID: 459562633}
+        m_TargetAssemblyTypeName: LoadScene, Assembly-CSharp
+        m_MethodName: LoadSceneByName
+        m_Mode: 5
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: Game
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!114 &829864626
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -3521,6 +3633,20 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 829864623}
   m_CullTransparentMesh: 1
+--- !u!114 &829864628
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 829864623}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 369902560295ab04e9a7d5681f367ca2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CheckContinue
+  toggleButton: {fileID: 829864625}
+  fileName: Slot1
 --- !u!1 &835879392
 GameObject:
   m_ObjectHideFlags: 0
@@ -3726,8 +3852,8 @@ RectTransform:
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
-  - {fileID: 497752182}
   - {fileID: 128426863}
+  - {fileID: 497752182}
   - {fileID: 1741779275}
   - {fileID: 36041669}
   - {fileID: 630895865}
@@ -4723,6 +4849,51 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
+--- !u!1 &1287013414
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1287013416}
+  - component: {fileID: 1287013415}
+  m_Layer: 0
+  m_Name: SelectSaveSlot
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &1287013415
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1287013414}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 57c48ed13d381984bbc4ca9cf35bf6e9, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SelectSaveSlot
+  _selectedFilePath: C:/Users/sargej/Documents/GitHub/2D Menu/Assets/SelectedSlot.json
+--- !u!4 &1287013416
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1287013414}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 805.9128, y: 460.6124, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1295605763
 GameObject:
   m_ObjectHideFlags: 0
@@ -5484,6 +5655,7 @@ GameObject:
   - component: {fileID: 1547038099}
   - component: {fileID: 1547038098}
   - component: {fileID: 1547038097}
+  - component: {fileID: 1547038100}
   m_Layer: 5
   m_Name: Slot 3 Button
   m_TagString: Untagged
@@ -5554,7 +5726,31 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 1547038098}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 1287013415}
+        m_TargetAssemblyTypeName: SelectSaveSlot, Assembly-CSharp
+        m_MethodName: SaveSelectedPath
+        m_Mode: 5
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: Slot3
+          m_BoolArgument: 0
+        m_CallState: 2
+      - m_Target: {fileID: 459562633}
+        m_TargetAssemblyTypeName: LoadScene, Assembly-CSharp
+        m_MethodName: LoadSceneByName
+        m_Mode: 5
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: Game
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!114 &1547038098
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -5593,6 +5789,20 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1547038095}
   m_CullTransparentMesh: 1
+--- !u!114 &1547038100
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1547038095}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 369902560295ab04e9a7d5681f367ca2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CheckContinue
+  toggleButton: {fileID: 1547038097}
+  fileName: Slot3
 --- !u!1 &1547233521
 GameObject:
   m_ObjectHideFlags: 0
@@ -6170,6 +6380,7 @@ GameObject:
   - component: {fileID: 1631228688}
   - component: {fileID: 1631228687}
   - component: {fileID: 1631228686}
+  - component: {fileID: 1631228689}
   m_Layer: 5
   m_Name: Slot 2 Button
   m_TagString: Untagged
@@ -6240,7 +6451,31 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 1631228687}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 1287013415}
+        m_TargetAssemblyTypeName: SelectSaveSlot, Assembly-CSharp
+        m_MethodName: SaveSelectedPath
+        m_Mode: 5
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: Slot2
+          m_BoolArgument: 0
+        m_CallState: 2
+      - m_Target: {fileID: 459562633}
+        m_TargetAssemblyTypeName: LoadScene, Assembly-CSharp
+        m_MethodName: LoadSceneByName
+        m_Mode: 5
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: Game
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!114 &1631228687
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -6279,6 +6514,20 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1631228684}
   m_CullTransparentMesh: 1
+--- !u!114 &1631228689
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1631228684}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 369902560295ab04e9a7d5681f367ca2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CheckContinue
+  toggleButton: {fileID: 1631228686}
+  fileName: Slot2
 --- !u!1 &1644282285
 GameObject:
   m_ObjectHideFlags: 0
@@ -6628,6 +6877,37 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1704241501}
   m_CullTransparentMesh: 1
+--- !u!1 &1712066745
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1712066746}
+  m_Layer: 0
+  m_Name: Steve
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1712066746
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1712066745}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0.38268343, z: 0, w: 0.92387956}
+  m_LocalPosition: {x: 50, y: 1, z: 50}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 45, z: 0}
 --- !u!1 &1712097045
 GameObject:
   m_ObjectHideFlags: 0
@@ -7265,7 +7545,43 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 1799033444}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 1287013415}
+        m_TargetAssemblyTypeName: SelectSaveSlot, Assembly-CSharp
+        m_MethodName: SaveSelectedPath
+        m_Mode: 5
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: Slot2
+          m_BoolArgument: 0
+        m_CallState: 2
+      - m_Target: {fileID: 1975671494}
+        m_TargetAssemblyTypeName: GameSaveAndLoad, Assembly-CSharp
+        m_MethodName: SaveGame
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+      - m_Target: {fileID: 459562633}
+        m_TargetAssemblyTypeName: LoadScene, Assembly-CSharp
+        m_MethodName: LoadSceneByName
+        m_Mode: 5
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: Game
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!114 &1799033444
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -8013,7 +8329,7 @@ GameObject:
   - component: {fileID: 1874972200}
   - component: {fileID: 1874972201}
   m_Layer: 5
-  m_Name: Save Slot Container
+  m_Name: Load Slot Container
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -8547,6 +8863,60 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1923225270}
   m_CullTransparentMesh: 1
+--- !u!1 &1975671493
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1975671495}
+  - component: {fileID: 1975671494}
+  m_Layer: 0
+  m_Name: GameSaveAndLoad
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &1975671494
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1975671493}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4d8c8a3b797694d4687d6400750bc7cb, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::GameSaveAndLoad
+  gameData:
+    characterName: 
+    level: 0
+    experience: 0
+    currentHealth: 0
+    maxHealth: 0
+    playerPosition: {x: 0, y: 0, z: 0}
+    playerRotation: {x: 0, y: 0, z: 0}
+    systemTimeDate: 
+  playerReference: {fileID: 1712066745}
+--- !u!4 &1975671495
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1975671493}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 805.9128, y: 460.6124, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1980427585
 GameObject:
   m_ObjectHideFlags: 0
@@ -9308,3 +9678,6 @@ SceneRoots:
   - {fileID: 459562632}
   - {fileID: 1845368028}
   - {fileID: 2108322057}
+  - {fileID: 1287013416}
+  - {fileID: 1975671495}
+  - {fileID: 1712066746}
